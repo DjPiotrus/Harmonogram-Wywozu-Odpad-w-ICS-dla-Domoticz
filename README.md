@@ -31,7 +31,7 @@ Wtyczka (plugin) w języku Python dla systemu inteligentnego domu **Domoticz** (
 
 2. Sklonuj swoje repozytorium GitHub (podmień adres URL na własny):
    ```bash
-   git clone https://github.com/TWOJ_LOGIN/harmonogram-odpadow-ics.git
+   git clone https://github.com/DjPiotrus/harmonogram-odpadow-ics.git
    ```
 
 3. Nadaj uprawnienia wykonywania plikowi `plugin.py`:
